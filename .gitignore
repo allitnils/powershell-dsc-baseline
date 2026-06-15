@@ -1,0 +1,4 @@
+*.mof
+*.meta.mof
+reports/
+*.log
